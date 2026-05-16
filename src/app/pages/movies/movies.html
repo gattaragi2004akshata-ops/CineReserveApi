@@ -1,0 +1,21 @@
+<div class="container">
+
+  <h1 class="title">🎬 CineReserve Movies</h1>
+
+  <div class="movie-grid">
+
+    <div class="movie-card" *ngFor="let movie of movies">
+
+      <h2>{{movie.title}}</h2>
+      <p>Genre: {{movie.genre}}</p>
+      <p>⭐ Rating: {{movie.rating}}</p>
+
+      <button (click)="openMovie(movie.id)">
+        Book Tickets
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

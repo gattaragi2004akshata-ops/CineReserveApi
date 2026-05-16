@@ -1,0 +1,56 @@
+<!-- <div class="booking">
+
+  <h2>🎟 Movie Booking</h2>
+  <p>Movie ID: {{movieId}}</p>
+
+  <app-seat-grid
+    (selectedSeatsChange)="onSeatChange($event)">
+  </app-seat-grid>
+
+  <div class="summary">
+    <h3>Selected Seats:</h3>
+
+    <p *ngFor="let seat of selectedSeats">
+      {{seat.row}}{{seat.number}}
+    </p>
+
+    <h3>Total: ₹{{getTotal()}}</h3>
+
+  </div>
+
+</div> -->
+<div class="booking">
+
+  <h2>🎟 Movie Booking</h2>
+  <p>Movie ID: {{movieId}}</p>
+
+  <app-seat-grid
+    (selectedSeatsChange)="onSeatChange($event)">
+  </app-seat-grid>
+
+  <div class="summary">
+    <h3>Selected Seats:</h3>
+
+    <p *ngFor="let seat of selectedSeats">
+      {{seat.row}}{{seat.number}}
+    </p>
+
+    <h3>Total: ₹{{getTotal()}}</h3>
+
+    <!-- ✅ BOOK NOW BUTTON -->
+    <button
+      class="book-btn"
+      (click)="bookNow()"
+      [disabled]="selectedSeats.length === 0">
+
+      🎟 Book Now
+    </button>
+
+    <!-- ✅ SUCCESS MESSAGE -->
+    <p class="success" *ngIf="bookingSuccess">
+      ✅ Booking Successful! : {{bookingRef}}
+    </p>
+
+  </div>
+
+</div>

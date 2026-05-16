@@ -1,0 +1,17 @@
+<div class="seat-container">
+
+  <div *ngFor="let row of rows" class="row">
+
+    <div
+      *ngFor="let col of cols"
+      class="seat"
+      [ngClass]="getClass(getSeat(row,col))"
+      (click)="toggleSeat(getSeat(row,col))">
+
+      {{row}}{{col}}
+
+    </div>
+
+  </div>
+
+</div>

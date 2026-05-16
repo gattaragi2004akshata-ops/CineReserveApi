@@ -1,0 +1,38 @@
+.seat-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+}
+
+.seat {
+  width: 30px;
+  height: 30px;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.available {
+  background: green;
+  color: white;
+}
+
+.selected {
+  background: blue;
+  color: white;
+}
+
+.sold {
+  background: grey;
+  pointer-events: none;
+  color: white;
+}
